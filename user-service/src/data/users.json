@@ -1,0 +1,4 @@
+[
+  { "id": 1, "name": "Juan", "email": "juan@example.com", "age": 30, "address": "Calle 123", "phone": "123456789" },
+  { "id": 2, "name": "María", "email": "maria@example.com", "age": 25, "address": "Avenida 456", "phone": "987654321" }
+]
